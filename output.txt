@@ -1,0 +1,69 @@
+{
+    "resultsCount": 4,
+    "results": [
+        {
+            "metrics": {
+                "id": "6111242100992",
+                "name": "perly",
+                "brand": "perly",
+                "quantity_label": "100 g",
+                "categories": "Dairies,Fermented foods,Fermented milk products,Snacks,Desserts,Dairy desserts,Fermented dairy desserts,Plain fermented dairy desserts,Plain fermented dairy desserts with cream",
+                "expiry_date": "30days",
+                "days_until_expiry": 19,
+                "last_modified_t": 1764930358,
+                "days_since_update": 5,
+                "nutrition_grade": "unknown",
+                "ecoscore": "b"
+            },
+            "discount": 20
+        },
+        {
+            "metrics": {
+                "id": "5740900404465",
+                "name": "Spreadable Slightly Salted",
+                "brand": "Lurpak",
+                "quantity_label": "400g",
+                "categories": "Dairies,Fats,Spreads,Spreadable fats,Animal fats,Dairy spreads,Milkfat,Butters",
+                "expiry_date": "2023-08-25",
+                "days_until_expiry": -838,
+                "last_modified_t": 1759166131,
+                "days_since_update": 71,
+                "nutrition_grade": "e",
+                "ecoscore": "d"
+            },
+            "discount": 50
+        },
+        {
+            "metrics": {
+                "id": "3329770077003",
+                "name": "Skyr nature 0%",
+                "brand": "Yoplait",
+                "quantity_label": "850 g",
+                "categories": "Produits laitiers,Produits fermentés,Produits laitiers fermentés,Fromages,Desserts,Desserts lactés,Desserts lactés fermentés,Fromages blancs - petit suisses et skyr,Desserts lactés fermentés nature,Skyrs,Skyrs nature",
+                "expiry_date": "07/03/2025",
+                "days_until_expiry": -160,
+                "last_modified_t": 1765271779,
+                "days_since_update": 1,
+                "nutrition_grade": "a",
+                "ecoscore": "a"
+            },
+            "discount": 50
+        },
+        {
+            "metrics": {
+                "id": "5411188110835",
+                "name": "Mandelmilch mit Zucker",
+                "brand": "alpro",
+                "quantity_label": "1 l",
+                "categories": "Getränke und Getränkezubereitungen, Pflanzliche Lebensmittel und Getränke, Getränke, Milchprodukte, Pflanzliche Lebensmittel, en:Dairy substitutes, Milchersatz, en:Milks (liquid and powder), Nüsse und Nussprodukte, Pflanzliche Getränke, Milch, Pflanzenmilch, Nussmilch, Mandelmilch, fr:lait-d-amande-avec-calcium-et-vitamines-ajoutes",
+                "expiry_date": "08/08/2023",
+                "days_until_expiry": -855,
+                "last_modified_t": 1764628271,
+                "days_since_update": 8,
+                "nutrition_grade": "c",
+                "ecoscore": "a"
+            },
+            "discount": 50
+        }
+    ]
+}
